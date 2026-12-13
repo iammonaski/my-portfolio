@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
+import GridLines from "@/components/GridLines";
 import Header from "@/components/Header";
 import SmoothScroll from "@/components/SmoothScroll";
 import "./globals.css";
@@ -12,6 +13,11 @@ const display = localFont({
 const body = localFont({
   src: "../fonts/lato/Lato-Regular.ttf",
   variable: "--font-lato",
+  display: "swap",
+});
+const serif = localFont({
+  src: "../fonts/apple_fonts/AppleGaramond.ttf",
+  variable: "--font-garamond",
   display: "swap",
 });
 
@@ -43,8 +49,9 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body className={`${display.variable} ${body.variable}`}>
+      <body className={`${display.variable} ${body.variable} ${serif.variable}`}>
         <SmoothScroll />
+        <GridLines />
         <Header />
         {children}
       </body>

@@ -3,7 +3,7 @@ import { experience } from "@/lib/experience";
 const Experience = () => (
   <section
     id="experience"
-    className="mx-auto w-[calc(100%_-_32px)] max-w-[960px] py-20 sm:w-[calc(100%_-_48px)] sm:py-32"
+    className="mx-auto w-[calc(100%_-_32px)] max-w-[760px] py-20 sm:w-[calc(100%_-_48px)] sm:py-32"
   >
     <div className="flex items-baseline gap-3 sm:gap-[18px]">
       <span className="technical-label text-signal">03</span>

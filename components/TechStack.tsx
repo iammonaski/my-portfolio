@@ -31,7 +31,7 @@ const TechStack = () => {
   }, [x]);
 
   return (
-    <section className="mx-auto w-[calc(100%_-_32px)] max-w-[960px] py-20 sm:w-[calc(100%_-_48px)] sm:py-28">
+    <section className="mx-auto w-[calc(100%_-_32px)] max-w-[760px] py-20 sm:w-[calc(100%_-_48px)] sm:py-28">
       <div className="flex items-baseline gap-3 sm:gap-[18px]">
         <span className="technical-label text-signal">05</span>
         <h2 className="font-display text-[1.8rem] font-normal tracking-[-0.03em] sm:text-[2.2rem]">

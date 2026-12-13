@@ -27,7 +27,7 @@ const toRoman = (value: number) => {
 };
 
 const Footer = () => (
-  <footer className="mx-auto flex w-[calc(100%_-_32px)] max-w-[960px] flex-col justify-between gap-5 py-7 text-copy sm:w-[calc(100%_-_48px)] sm:flex-row sm:items-center">
+  <footer className="mx-auto flex w-[calc(100%_-_32px)] max-w-[760px] flex-col justify-between gap-5 py-7 text-copy sm:w-[calc(100%_-_48px)] sm:flex-row sm:items-center">
     <span className="technical-label">
       © {toRoman(new Date().getFullYear())} Monaski
     </span>

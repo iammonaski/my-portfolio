@@ -22,64 +22,62 @@ const Header = () => {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-6 sm:pt-4">
-      <div className="relative mx-auto max-w-[960px]">
-        <div className="flex h-14 items-center justify-between border border-white/[0.06] bg-canvas/80 px-4 shadow-[0_12px_36px_rgba(0,0,0,0.22)] backdrop-blur-xl supports-[backdrop-filter]:bg-canvas/65 sm:px-5">
+    <header className="fixed inset-x-0 top-0 z-50">
+      <div className="relative mx-auto w-[calc(100%_-_32px)] max-w-[760px] sm:w-[calc(100%_-_48px)]">
+        <div className="flex h-16 items-center justify-between border-x border-b border-rule bg-canvas/80 px-6 backdrop-blur-xl supports-[backdrop-filter]:bg-canvas/65 sm:px-8">
           <Link
             href="/"
-            className="flex items-center gap-2.5 font-mono text-xs font-bold tracking-[0.05em] uppercase"
+            className="font-serif text-[26px] leading-none tracking-[-0.02em] text-ink transition-colors hover:text-signal"
             onClick={() => setOpen(false)}
           >
-            <span className="inline-block h-5 w-1.5 -skew-x-[22deg] bg-signal" />
-            <span>monaski</span>
+            Monaski
           </Link>
 
-          <nav
-            className="hidden items-center gap-6 font-mono text-[0.66rem] text-copy uppercase md:flex"
-            aria-label="Primary navigation"
-          >
-            {navigation.map((item) => (
-              <a
-                key={item.href}
-                className="transition-colors hover:text-ink"
-                href={item.href}
-              >
-                {item.label}
-              </a>
-            ))}
+          <div className="flex items-center gap-6 sm:gap-7">
+            <nav
+              className="hidden items-center gap-6 text-[13px] text-copy md:flex sm:gap-7"
+              aria-label="Primary navigation"
+            >
+              {navigation.map((item) => (
+                <a
+                  key={item.href}
+                  className="transition-colors hover:text-ink"
+                  href={item.href}
+                >
+                  {item.label}
+                </a>
+              ))}
+            </nav>
+
             <a
               href="/assets/resume/Ojomona_Inedu_Resume.pdf"
               download
-              className="flex items-center gap-1.5 text-copy transition-colors hover:text-ink"
+              aria-label="Download résumé"
+              title="Résumé"
+              className="hidden size-9 items-center justify-center rounded-full border border-rule text-copy transition-colors hover:border-zinc-600 hover:text-ink md:flex"
             >
-              Resume <FileText size={13} />
+              <FileText size={15} />
             </a>
-          </nav>
 
-          <button
-            type="button"
-            className="flex size-9 items-center justify-center bg-zinc-900 text-ink transition-colors hover:bg-zinc-800 md:hidden"
-            aria-label={open ? "Close menu" : "Open menu"}
-            aria-expanded={open}
-            aria-controls="mobile-navigation"
-            onClick={() => setOpen((value) => !value)}
-          >
-            {open ? <X size={19} /> : <Menu size={19} />}
-          </button>
+            <button
+              type="button"
+              className="flex size-9 items-center justify-center text-ink transition-colors hover:text-signal md:hidden"
+              aria-label={open ? "Close menu" : "Open menu"}
+              aria-expanded={open}
+              aria-controls="mobile-navigation"
+              onClick={() => setOpen((value) => !value)}
+            >
+              {open ? <X size={19} /> : <Menu size={19} />}
+            </button>
+          </div>
         </div>
 
         {open && (
           <nav
             id="mobile-navigation"
-            className="absolute inset-x-0 top-[62px] border border-white/[0.07] bg-[#101010]/95 p-3 shadow-[0_24px_70px_rgba(0,0,0,0.55)] backdrop-blur-2xl md:hidden"
+            className="absolute inset-x-0 top-full mt-2 border border-rule bg-[#101010]/95 p-3 backdrop-blur-2xl md:hidden"
             aria-label="Mobile navigation"
           >
-            <div className="px-2 pt-2 pb-4">
-              <p className="technical-label text-zinc-600">
-                Navigate / Monaski
-              </p>
-            </div>
-
             <div>
               {navigation.map((item) => (
                 <a
@@ -103,10 +101,10 @@ const Header = () => {
               href="/assets/resume/Ojomona_Inedu_Resume.pdf"
               download
             >
-              Download resume <FileText size={15} />
+              Download résumé <FileText size={15} />
             </a>
 
-            <div className="mt-3 grid grid-cols-3 border-t border-white/[0.07] pt-3">
+            <div className="mt-3 grid grid-cols-3 border-t border-rule pt-3">
               <a
                 className="flex min-h-12 flex-col items-center justify-center gap-1.5 text-zinc-500 transition-colors hover:text-signal"
                 href="https://github.com/skidev101"
@@ -120,7 +118,7 @@ const Header = () => {
                 </span>
               </a>
               <a
-                className="flex min-h-12 flex-col items-center justify-center gap-1.5 border-x border-white/[0.07] text-zinc-500 transition-colors hover:text-signal"
+                className="flex min-h-12 flex-col items-center justify-center gap-1.5 border-x border-rule text-zinc-500 transition-colors hover:text-signal"
                 href="https://linkedin.com/in/ojomonaethaninedu"
                 target="_blank"
                 rel="noreferrer"

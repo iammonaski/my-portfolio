@@ -4,7 +4,7 @@ import ContactForm from "./ContactForm";
 const CallToAction = () => (
   <section
     id="contact"
-    className="mx-auto w-[calc(100%_-_32px)] max-w-[960px] py-20 sm:w-[calc(100%_-_48px)] sm:pt-32 sm:pb-24"
+    className="mx-auto w-[calc(100%_-_32px)] max-w-[760px] py-20 sm:w-[calc(100%_-_48px)] sm:pt-32 sm:pb-24"
   >
     <div className="flex items-baseline gap-3 sm:gap-[18px]">
       <span className="technical-label text-signal">06</span>

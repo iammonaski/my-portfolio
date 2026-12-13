@@ -8,6 +8,7 @@
   --color-signal: #f07a3c;
   --font-sans: var(--font-lato);
   --font-display: var(--font-apple);
+  --font-serif: var(--font-garamond);
 }
 
 @layer base {
@@ -62,8 +63,81 @@
   box-shadow: 0 0 20px rgba(240, 122, 60, 0.25);
 }
 
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes status-pulse {
+  0%,
+  100% {
+    opacity: 0.3;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.9);
+  }
+}
+
+@keyframes scroll-cue {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: translateY(0);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(3px);
+  }
+}
+
+.hero-rise {
+  animation: hero-rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.status-pulse {
+  animation: status-pulse 2.6s ease-in-out infinite;
+}
+
+.scroll-cue {
+  animation: scroll-cue 2.4s ease-in-out infinite;
+}
+
+.text-glitch {
+  text-shadow:
+    -1.5px 0 rgb(0 200 255 / 0.6),
+    1.5px 0 rgb(255 80 0 / 0.6);
+}
+
+@keyframes scanline {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(100%);
+  }
+}
+
+.animate-scanline {
+  animation: scanline 8s linear infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .hero-rise,
+  .status-pulse,
+  .scroll-cue,
+  .animate-scanline {
+    animation: none;
   }
 }

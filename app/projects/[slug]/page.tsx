@@ -17,7 +17,7 @@ export default async function ProjectPage({
   if (!project) notFound();
 
   return (
-    <main className="mx-auto min-h-screen w-[calc(100%_-_32px)] max-w-[960px] pt-28 pb-20 sm:w-[calc(100%_-_48px)] sm:pt-40">
+    <main className="mx-auto min-h-screen w-[calc(100%_-_32px)] max-w-[760px] pt-28 pb-20 sm:w-[calc(100%_-_48px)] sm:pt-40">
       <Link
         href="/#work"
         className="technical-label inline-flex items-center gap-2 text-copy transition-colors hover:text-signal"
