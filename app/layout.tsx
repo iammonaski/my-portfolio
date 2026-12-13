@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import GridLines from "@/components/GridLines";
 import Header from "@/components/Header";
+import SideNav from "@/components/SideNav";
 import SmoothScroll from "@/components/SmoothScroll";
 import "./globals.css";
 
@@ -53,6 +54,7 @@ export default function RootLayout({
         <SmoothScroll />
         <GridLines />
         <Header />
+        <SideNav />
         {children}
       </body>
     </html>

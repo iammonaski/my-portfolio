@@ -17,81 +17,87 @@ export default async function ProjectPage({
   if (!project) notFound();
 
   return (
-    <main className="mx-auto min-h-screen w-[calc(100%_-_32px)] max-w-[760px] pt-28 pb-20 sm:w-[calc(100%_-_48px)] sm:pt-40">
+    <main className="mx-auto min-h-screen w-[calc(100%_-_32px)] max-w-[760px] px-6 pt-28 pb-20 sm:w-[calc(100%_-_48px)] sm:px-8 sm:pt-36">
       <Link
         href="/#work"
-        className="technical-label inline-flex items-center gap-2 text-copy transition-colors hover:text-signal"
+        className="technical-label inline-flex items-center gap-2 text-copy transition-colors hover:text-ink"
       >
         <ArrowLeft size={14} /> Back to work
       </Link>
-      <div className="mt-8 grid gap-8 py-8 md:grid-cols-[1fr_300px] md:items-end">
+
+      <div className="mt-8 grid gap-8 border-b border-rule pb-10 md:grid-cols-[1fr_auto] md:items-end">
         <div>
-          <span className="technical-label text-signal">
-            Case file / {project.slug}
-          </span>
-          <h1 className="mt-4 font-display text-5xl tracking-[-0.04em] sm:text-7xl">
+          <h1 className="font-display text-[2.2rem] leading-none font-bold tracking-[-0.03em] sm:text-[3rem]">
             {project.title}
           </h1>
-          <p className="mt-3 max-w-xl text-lg text-copy">{project.subtitle}</p>
+          <p className="mt-3 max-w-xl text-base leading-7 text-copy">
+            {project.subtitle}
+          </p>
         </div>
         <div className="flex gap-2 md:justify-end">
           <a
             href={project.links.live}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex h-11 items-center gap-2 bg-ink px-4 font-mono text-[0.68rem] uppercase text-canvas transition-colors hover:bg-signal"
+            className="inline-flex h-10 items-center gap-2 border border-rule px-4 font-mono text-[0.68rem] uppercase text-ink transition-colors hover:border-zinc-600"
           >
-            Live project <ArrowUpRight size={15} />
+            Live project <ArrowUpRight size={14} />
           </a>
           <a
             href={project.links.github}
             target="_blank"
             rel="noreferrer"
             aria-label="View source code"
-            className="flex size-11 items-center justify-center bg-zinc-900 transition-colors hover:bg-signal"
+            className="flex size-10 items-center justify-center border border-rule text-copy transition-colors hover:border-zinc-600 hover:text-ink"
           >
             <Github size={16} />
           </a>
         </div>
       </div>
-      <div className="grid gap-10 py-12 md:grid-cols-[1fr_1.5fr] md:gap-[12%]">
+
+      <div className="grid gap-8 border-b border-rule py-10 md:grid-cols-[180px_1fr]">
         <div>
           <p className="technical-label text-copy">Overview</p>
-          <p className="mt-5 max-w-[180px] font-mono text-xs uppercase text-signal">
+          <p className="mt-3 text-sm leading-6 font-semibold text-ink">
             {project.outcome}
           </p>
         </div>
-        <p className="text-lg leading-8 text-copy">{project.description}</p>
+        <p className="text-base leading-7 text-copy">{project.description}</p>
       </div>
-      <div className="grid gap-4 py-8 sm:grid-cols-3">
+
+      <div className="grid gap-4 border-b border-rule py-8 sm:grid-cols-3">
         {[
           ["Role", project.role],
           ["Category", project.category],
           ["Year", project.year],
         ].map(([label, value]) => (
-          <div key={label} className="bg-zinc-900 p-4">
+          <div key={label} className="border-t border-rule pt-3">
             <p className="technical-label text-copy">{label}</p>
-            <p className="mt-3 text-sm text-ink">{value}</p>
+            <p className="mt-1.5 text-sm text-ink">{value}</p>
           </div>
         ))}
       </div>
-      <div className="py-8">
+
+      <div className="border-b border-rule py-8">
         <p className="technical-label text-copy">What I built</p>
-        <div className="mt-5 grid gap-3 sm:grid-cols-2">
+        <div className="mt-4 grid gap-3 sm:grid-cols-2">
           {project.highlights.map((highlight, index) => (
             <div
               key={highlight}
               className="flex gap-3 text-sm leading-6 text-copy"
             >
-              <span className="technical-label text-signal">0{index + 1}</span>
+              <span className="technical-label text-zinc-500">
+                0{index + 1}
+              </span>
               <span>{highlight}</span>
             </div>
           ))}
         </div>
       </div>
-      <div className="py-6">
-        <span className="technical-label text-copy">Built with</span>
-        <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2">
+
+      <div className="border-b border-rule py-6">
+        <p className="technical-label text-copy">Built with</p>
+        <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2">
           {project.stack.map((tech) => (
             <span key={tech} className="technical-label text-ink">
               {tech}
@@ -99,11 +105,12 @@ export default async function ProjectPage({
           ))}
         </div>
       </div>
-      <div className="grid gap-4 py-12 md:grid-cols-2">
+
+      <div className="grid gap-4 pt-8 md:grid-cols-2">
         {project.images.map((image, index) => (
           <div
             key={`${image}-${index}`}
-            className="relative aspect-[1.4] overflow-hidden bg-zinc-900"
+            className="relative aspect-[1.4] overflow-hidden border border-rule bg-zinc-900"
           >
             <Image
               src={image}
