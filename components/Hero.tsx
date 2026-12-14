@@ -6,9 +6,9 @@ const Hero = () => (
   <section id="home" className="border-b border-rule pt-24 sm:pt-28">
     <div className="mx-auto w-[calc(100%_-_32px)] max-w-[760px] px-6 sm:w-[calc(100%_-_48px)] sm:px-8">
       <div className="hero-rise py-7 sm:py-9">
-        <div className="flex items-center gap-5 sm:gap-8">
+        <div className="flex flex-col items-start gap-5 sm:flex-row sm:items-center sm:gap-8">
           <div className="relative shrink-0">
-            <div className="relative size-24 overflow-hidden rounded-xl border border-rule bg-zinc-900 shadow-md sm:size-[136px]">
+            <div className="relative size-20 overflow-hidden rounded-xl border border-rule bg-zinc-900 shadow-md sm:size-[136px]">
               <Image
                 src="/dp.jpeg"
                 alt="Ojomona Ethan Inedu"
