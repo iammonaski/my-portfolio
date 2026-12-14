@@ -1,9 +1,16 @@
-import { ArrowUpRight, FileText, Github, Mail } from "lucide-react";
+import {
+  ArrowUpRight,
+  FileText,
+  Github,
+  Linkedin,
+  Mail,
+  Twitter,
+} from "lucide-react";
 import ContactForm from "./ContactForm";
 
 const CallToAction = () => (
   <section id="contact" className="border-b border-rule">
-    <div className="mx-auto w-[calc(100%_-_32px)] max-w-[760px] px-6 py-20 sm:w-[calc(100%_-_48px)] sm:px-8 sm:py-24">
+    <div className="mx-auto w-[calc(100%_-_32px)] max-w-[760px] px-6 pt-20 pb-14 sm:w-[calc(100%_-_48px)] sm:px-8 sm:pt-24 sm:pb-16">
       <h2 className="font-display text-[1.6rem] font-bold tracking-[-0.02em] text-ink/85 sm:text-[1.8rem]">
         Contact
       </h2>
@@ -42,6 +49,43 @@ const CallToAction = () => (
           </div>
         </div>
         <ContactForm />
+      </div>
+      <div className="mt-16 flex flex-col justify-between gap-4 border-t border-rule pt-6 sm:mt-20 sm:flex-row sm:items-center">
+        <span className="technical-label">
+          © {new Date().getFullYear()} Monaski
+        </span>
+        <div className="flex items-center gap-1">
+          {[
+            {
+              href: "https://github.com/iammonaski",
+              label: "GitHub",
+              Icon: Github,
+            },
+            {
+              href: "https://linkedin.com/in/ojomonaethaninedu",
+              label: "LinkedIn",
+              Icon: Linkedin,
+            },
+            { href: "https://x.com/monaski_", label: "X", Icon: Twitter },
+            {
+              href: "mailto:skidev101@gmail.com",
+              label: "Email",
+              Icon: Mail,
+            },
+          ].map(({ href, label, Icon }) => (
+            <a
+              key={label}
+              className="flex size-9 items-center justify-center text-copy transition-colors hover:text-ink"
+              href={href}
+              {...(href.startsWith("http")
+                ? { target: "_blank", rel: "noreferrer" }
+                : {})}
+              aria-label={label}
+            >
+              <Icon size={16} />
+            </a>
+          ))}
+        </div>
       </div>
     </div>
   </section>
