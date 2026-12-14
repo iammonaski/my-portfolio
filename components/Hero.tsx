@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, Clock, MapPin } from "lucide-react";
-import LocalTime from "./LocalTime";
+import { ArrowUpRight, MapPin } from "lucide-react";
 
 const Hero = () => (
   <section id="home" className="border-b border-rule pt-24 sm:pt-28">
@@ -62,9 +61,12 @@ const Hero = () => (
                 Nigeria
               </span>
               <span className="text-zinc-600">·</span>
-              <span className="flex items-center gap-1.5">
-                <Clock size={13} className="shrink-0" />
-                <LocalTime />
+              <span className="flex items-center gap-1.5 text-emerald-400/80">
+                <span
+                  className="size-1.5 rounded-full bg-emerald-400/70"
+                  aria-hidden="true"
+                />
+                Available to work
               </span>
             </p>
           </div>

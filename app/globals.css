@@ -6,9 +6,9 @@
   --color-copy: #8a8a84;
   --color-rule: #242421;
   --color-signal: #f07a3c;
-  --font-sans: var(--font-lato);
-  --font-display: var(--font-apple);
-  --font-serif: var(--font-garamond);
+  --font-sans: var(--font-satoshi);
+  --font-display: var(--font-satoshi);
+  --font-serif: var(--font-satoshi);
 }
 
 @layer base {

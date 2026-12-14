@@ -6,19 +6,10 @@ import SideNav from "@/components/SideNav";
 import SmoothScroll from "@/components/SmoothScroll";
 import "./globals.css";
 
-const display = localFont({
-  src: "../fonts/BricolageGrotesque.ttf",
-  variable: "--font-apple",
-  display: "swap",
-});
-const body = localFont({
-  src: "../fonts/lato/Lato-Regular.ttf",
-  variable: "--font-lato",
-  display: "swap",
-});
-const serif = localFont({
-  src: "../fonts/apple_fonts/AppleGaramond.ttf",
-  variable: "--font-garamond",
+// Satoshi, served locally. Not on Google Fonts.
+const satoshi = localFont({
+  src: "../fonts/Satoshi-Regular.otf",
+  variable: "--font-satoshi",
   display: "swap",
 });
 
@@ -50,7 +41,7 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body className={`${display.variable} ${body.variable} ${serif.variable}`}>
+      <body className={satoshi.variable}>
         <SmoothScroll />
         <GridLines />
         <Header />
