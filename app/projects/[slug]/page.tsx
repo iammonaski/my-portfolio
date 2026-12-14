@@ -58,7 +58,7 @@ export default async function ProjectPage({
       <div className="grid gap-8 border-b border-rule py-10 md:grid-cols-[180px_1fr]">
         <div>
           <p className="technical-label text-copy">Overview</p>
-          <p className="mt-3 text-sm leading-6 font-semibold text-ink">
+          <p className="mt-3 text-sm leading-6 font-medium text-ink">
             {project.outcome}
           </p>
         </div>

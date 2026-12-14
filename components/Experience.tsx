@@ -13,7 +13,7 @@ const Experience = () => (
             className="grid gap-2 border-t border-rule py-6 sm:grid-cols-[1fr_auto] sm:gap-x-8"
           >
             <div>
-              <h3 className="font-display text-xl font-semibold tracking-[-0.01em]">
+              <h3 className="font-display text-xl font-medium tracking-[-0.01em]">
                 {item.role}
               </h3>
               <p className="mt-1 text-sm text-copy">{item.company}</p>

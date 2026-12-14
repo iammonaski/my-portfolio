@@ -6,11 +6,16 @@ import SideNav from "@/components/SideNav";
 import SmoothScroll from "@/components/SmoothScroll";
 import "./globals.css";
 
-// Satoshi, served locally. Not on Google Fonts.
+// Satoshi, served locally. Not on Google Fonts. Only the weights the UI uses
+// are shipped; there is no 600, so headings use medium (500) above regular.
 const satoshi = localFont({
-  src: "../fonts/Satoshi-Regular.otf",
   variable: "--font-satoshi",
   display: "swap",
+  src: [
+    { path: "../fonts/Satoshi-Regular.otf", weight: "400", style: "normal" },
+    { path: "../fonts/Satoshi-Medium.otf", weight: "500", style: "normal" },
+    { path: "../fonts/Satoshi-Bold.otf", weight: "700", style: "normal" },
+  ],
 });
 
 export const metadata: Metadata = {

@@ -18,7 +18,7 @@ const ProjectCard = ({ slug, image, title, subtitle, links }: Project) => (
       />
     </Link>
     <div className="pt-4">
-      <h3 className="font-display text-xl font-semibold tracking-[-0.01em] transition-colors group-hover/article:text-signal">
+      <h3 className="font-display text-xl font-medium tracking-[-0.01em] transition-colors group-hover/article:text-signal">
         {title}
       </h3>
       <p className="mt-1.5 max-w-sm text-sm leading-6 text-copy">{subtitle}</p>

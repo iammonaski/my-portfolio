@@ -47,7 +47,7 @@ const Projects = () => (
 
               <div className="flex flex-col md:border-l md:border-rule md:pl-8">
                 <div className="flex flex-wrap items-start justify-between gap-x-4 gap-y-2">
-                  <h3 className="font-display text-xl font-semibold tracking-[-0.01em] transition-colors group-hover:text-signal">
+                  <h3 className="font-display text-xl font-medium tracking-[-0.01em] transition-colors group-hover:text-signal">
                     <Link href={`/projects/${project.slug}`}>
                       {project.title}
                     </Link>
