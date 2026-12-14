@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { JetBrains_Mono } from "next/font/google";
 import localFont from "next/font/local";
 import GridLines from "@/components/GridLines";
 import Header from "@/components/Header";
@@ -16,6 +17,15 @@ const satoshi = localFont({
     { path: "../fonts/Satoshi-Medium.otf", weight: "500", style: "normal" },
     { path: "../fonts/Satoshi-Bold.otf", weight: "700", style: "normal" },
   ],
+});
+
+// Labels, metadata and status text. next/font only loads the weights we ask
+// for, so the 400 and 500 the UI actually uses are the only ones shipped.
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ["latin"],
+  variable: "--font-jetbrains-mono",
+  weight: ["400", "500"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -46,7 +56,7 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body className={satoshi.variable}>
+      <body className={`${satoshi.variable} ${jetbrainsMono.variable}`}>
         <SmoothScroll />
         <GridLines />
         <Header />

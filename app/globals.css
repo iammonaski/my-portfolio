@@ -9,6 +9,7 @@
   --font-sans: var(--font-satoshi);
   --font-display: var(--font-satoshi);
   --font-serif: var(--font-satoshi);
+  --font-mono: var(--font-jetbrains-mono);
 }
 
 @layer base {
