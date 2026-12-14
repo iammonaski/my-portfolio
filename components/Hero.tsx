@@ -1,6 +1,6 @@
 import Image from "next/image";
-import Link from "next/link";
-import { ArrowUpRight, MapPin } from "lucide-react";
+import { MapPin } from "lucide-react";
+import SplitText from "@/components/SplitText";
 
 const Hero = () => (
   <section id="home" className="border-b border-rule pt-24 sm:pt-28">
@@ -21,39 +21,25 @@ const Hero = () => (
           </div>
 
           <div className="min-w-0">
-            <h1 className="font-display text-[1.65rem] leading-[1.05] font-bold tracking-[-0.02em] text-ink sm:text-[2.1rem]">
-              Ojomona Ethan Inedu{" "}
-              <ArrowUpRight
-                aria-hidden="true"
-                size={20}
-                strokeWidth={2.5}
-                className="inline-block shrink-0 align-[0.08em] text-signal"
-              />
-            </h1>
+            <SplitText
+              tag="h1"
+              text="Ojomona Ethan Inedu"
+              className="font-display text-[1.65rem] leading-[1.05] font-bold tracking-[-0.02em] text-ink sm:text-[2.1rem]"
+              effect="rise"
+              delay={20}
+              duration={0.45}
+              startDelay={0}
+            />
 
             <a
-              href="https://x.com/monaski_"
+              href="https://github.com/iammonaski"
               target="_blank"
               rel="noreferrer"
               className="mt-1.5 inline-block font-mono text-[13px] text-copy transition-colors hover:text-ink"
             >
-              @monaski_
+              @iammonaski
             </a>
 
-            <p className="mt-2.5 text-sm font-semibold text-ink sm:text-[15px]">
-              Building{" "}
-              <Link
-                href="/projects/zury"
-                className="transition-colors hover:text-signal"
-              >
-                Zury
-              </Link>{" "}
-              <ArrowUpRight
-                aria-hidden="true"
-                size={12}
-                className="inline-block text-signal"
-              />
-            </p>
 
             <p className="mt-3 flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-[12px] text-copy">
               <span className="flex items-center gap-1.5">
