@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { JetBrains_Mono } from "next/font/google";
+import { JetBrains_Mono, Press_Start_2P } from "next/font/google";
 import localFont from "next/font/local";
 import GridLines from "@/components/GridLines";
 import Header from "@/components/Header";
@@ -25,6 +25,15 @@ const jetbrainsMono = JetBrains_Mono({
   subsets: ["latin"],
   variable: "--font-jetbrains-mono",
   weight: ["400", "500"],
+  display: "swap",
+});
+
+// The pixel face ReactBits uses for its Shuffle wordmark. Latin only: the
+// wordmark is set in English, and the full glyph set is large for one line.
+const pressStart = Press_Start_2P({
+  subsets: ["latin"],
+  variable: "--font-pixel",
+  weight: "400",
   display: "swap",
 });
 
@@ -56,7 +65,9 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body className={`${satoshi.variable} ${jetbrainsMono.variable}`}>
+      <body
+        className={`${satoshi.variable} ${jetbrainsMono.variable} ${pressStart.variable}`}
+      >
         <SmoothScroll />
         <GridLines />
         <Header />

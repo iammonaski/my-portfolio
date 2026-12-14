@@ -7,6 +7,7 @@ import {
   Twitter,
 } from "lucide-react";
 import ContactForm from "./ContactForm";
+import Shuffle from "./Shuffle";
 
 const CallToAction = () => (
   <section id="contact" className="border-b border-rule">
@@ -86,6 +87,23 @@ const CallToAction = () => (
             </a>
           ))}
         </div>
+      </div>
+      {/* The pixel face advances exactly one em per glyph, so "Monaski" is
+          seven ems wide. Sizing against the column makes the wordmark fill
+          the measure at every width: 100 / 7 ≈ 14.2cqw. */}
+      <div className="@container mt-14 text-center sm:mt-16">
+        <Shuffle
+          text="Monaski"
+          tag="p"
+          textAlign="center"
+          // The wordmark ends the page, so it can never rise as far up the
+          // viewport as the default threshold asks. Trigger on entry instead.
+          threshold={0}
+          // Play again every time the wordmark scrolls back into view, not
+          // just the first time.
+          triggerOnce={false}
+          className="text-[14.2cqw] text-ink/85"
+        />
       </div>
     </div>
   </section>
