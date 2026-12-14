@@ -3,7 +3,7 @@ import { experience } from "@/lib/experience";
 const Experience = () => (
   <section id="experience" className="border-b border-rule">
     <div className="mx-auto w-[calc(100%_-_32px)] max-w-[760px] px-6 py-20 sm:w-[calc(100%_-_48px)] sm:px-8 sm:py-24">
-      <h2 className="font-display text-[1.6rem] font-bold tracking-[-0.02em] sm:text-[1.8rem]">
+      <h2 className="font-display text-[1.6rem] font-bold tracking-[-0.02em] text-ink/85 sm:text-[1.8rem]">
         Experience
       </h2>
       <div className="mt-8">
