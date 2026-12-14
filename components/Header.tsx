@@ -33,28 +33,13 @@ const Header = () => {
             Monaski
           </Link>
 
-          <div className="flex items-center gap-6 sm:gap-7">
-            <nav
-              className="hidden items-center gap-6 text-[13px] text-copy md:flex sm:gap-7"
-              aria-label="Primary navigation"
-            >
-              {navigation.map((item) => (
-                <a
-                  key={item.href}
-                  className="transition-colors hover:text-ink"
-                  href={item.href}
-                >
-                  {item.label}
-                </a>
-              ))}
-            </nav>
-
+          <div className="flex items-center gap-3 sm:gap-4">
             <a
               href="/assets/resume/Ojomona_Inedu_Resume.pdf"
               download
               aria-label="Download résumé"
               title="Résumé"
-              className="hidden size-9 items-center justify-center rounded-full border border-rule text-copy transition-colors hover:border-zinc-600 hover:text-ink md:flex"
+              className="flex size-9 items-center justify-center rounded-full border border-rule text-copy transition-colors hover:border-zinc-600 hover:text-ink"
             >
               <FileText size={15} />
             </a>
