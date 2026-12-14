@@ -26,7 +26,7 @@ const CallToAction = () => (
           <div className="technical-label mt-6 flex flex-wrap gap-5 text-copy">
             <a
               className="inline-flex items-center gap-1.5 transition-colors hover:text-ink"
-              href="https://github.com/skidev101"
+              href="https://github.com/iammonaski"
               target="_blank"
               rel="noreferrer"
             >

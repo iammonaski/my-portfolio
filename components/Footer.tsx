@@ -8,7 +8,7 @@ const Footer = () => (
     <div className="flex items-center gap-1">
       {[
         {
-          href: "https://github.com/skidev101",
+          href: "https://github.com/iammonaski",
           label: "GitHub",
           Icon: Github,
         },

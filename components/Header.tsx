@@ -92,7 +92,7 @@ const Header = () => {
             <div className="mt-3 grid grid-cols-3 border-t border-rule pt-3">
               <a
                 className="flex min-h-12 flex-col items-center justify-center gap-1.5 text-zinc-500 transition-colors hover:text-signal"
-                href="https://github.com/skidev101"
+                href="https://github.com/iammonaski"
                 target="_blank"
                 rel="noreferrer"
                 aria-label="GitHub"

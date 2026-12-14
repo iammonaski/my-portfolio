@@ -20,7 +20,7 @@ export const projects: Project[] = [
     ],
     links: {
       live: "https://jsyk.pxxl.click",
-      github: "https://github.com/skidev101/jsyk",
+      github: "https://github.com/iammonaski/jsyk",
     },
     stack: [
       "React",
@@ -57,7 +57,7 @@ export const projects: Project[] = [
     ],
     links: {
       live: "https://zury-web-theta.vercel.app/",
-      github: "https://github.com/skidev101/zury",
+      github: "https://github.com/iammonaski/zury",
     },
     stack: [
       "Next.js",
@@ -95,7 +95,7 @@ export const projects: Project[] = [
   //   ],
   //   links: {
   //     live: "https://be-studio.vercel.app/",
-  //     github: "https://github.com/skidev101/be-studio",
+  //     github: "https://github.com/iammonaski/be-studio",
   //   },
   //   stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Resend"],
   //   images: [
@@ -124,7 +124,7 @@ export const projects: Project[] = [
     ],
     links: {
       live: "https://startuplens-ten.vercel.app/",
-      github: "https://github.com/skidev101/startuplens",
+      github: "https://github.com/iammonaski/startuplens",
     },
     stack: ["Next.js", "Tailwind CSS", "Sanity"],
     images: [
