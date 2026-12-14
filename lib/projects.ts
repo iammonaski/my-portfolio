@@ -2,6 +2,48 @@ import type { Project } from "@/types";
 
 export const projects: Project[] = [
   {
+    slug: "sivva",
+    image: "/images/sivva/sivva.png",
+    title: "Sivva",
+    subtitle:
+      "AI study companion that turns lecture material into understanding",
+    description:
+      "Sivva turns a lecture PDF or DOCX into a study workspace: an AI-generated overview, ordered topics, key concepts, and a grounded tutor that answers with page citations. I designed and built the whole product — document pipeline, AI analysis, streaming tutor, and practice tools — around a quiet academic interface that keeps the current study task in focus.",
+    role: "Product design & full-stack engineering",
+    year: "2026",
+    category: "AI product / Education",
+    outcome:
+      "A complete study workflow where any uploaded lecture becomes notes, cited answers, and practice material in one place.",
+    highlights: [
+      "PDF and DOCX extraction with private, owner-scoped storage",
+      "Gemini-generated overview, topics, key concepts, and glossary",
+      "Streaming tutor grounded in retrieved passages with source references",
+      "Quizzes and flashcards generated from the same material",
+      "Related videos and papers grouped by topic",
+      "Typed end-to-end with tRPC, PostgreSQL, and Drizzle",
+    ],
+    links: {
+      live: "https://sivva.vercel.app/",
+      github: "https://github.com/iammonaski/sivva",
+    },
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "tRPC",
+      "Tailwind CSS",
+      "PostgreSQL",
+      "Drizzle",
+      "Better Auth",
+      "Gemini",
+      "Cloudinary",
+    ],
+    images: [
+      "/images/sivva/sivva.png",
+      "/images/sivva/sivva-dashboard-dark.png",
+      "/images/sivva/sivva-dashboard-light.png",
+    ],
+  },
+  {
     slug: "jsyk",
     image: "/images/jsyk/jsyk-landing.png",
     title: "JSYK",
@@ -105,34 +147,6 @@ export const projects: Project[] = [
   //     "/images/zury/zury_3.png",
   //   ],
   // },
-  {
-    slug: "startuplens",
-    image: "/images/startuplens/startup-lens.png",
-    title: "StartupLens",
-    subtitle: "Startup pitching and discovery platform",
-    description:
-      "StartupLens gives founders a structured way to present startup ideas and gives visitors a clear way to discover them. I built the publishing and discovery experience around reusable content models and a focused visual hierarchy.",
-    role: "Frontend engineering",
-    year: "2025",
-    category: "Founder platform",
-    outcome:
-      "A content-driven product for publishing and discovering early-stage startup ideas.",
-    highlights: [
-      "Structured startup profiles",
-      "CMS-backed publishing",
-      "Responsive discovery interface",
-    ],
-    links: {
-      live: "https://startuplens-ten.vercel.app/",
-      github: "https://github.com/iammonaski/startuplens",
-    },
-    stack: ["Next.js", "Tailwind CSS", "Sanity"],
-    images: [
-      "/images/startuplens/startup-lens.png",
-      "/images/startuplens/startup-lens_1.png",
-      "/images/startuplens/startup-lens_2.png",
-    ],
-  },
 ];
 
 export function getProjectBySlug(slug: string) {
