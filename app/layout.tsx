@@ -5,6 +5,7 @@ import GridLines from "@/components/GridLines";
 import Header from "@/components/Header";
 import SideNav from "@/components/SideNav";
 import SmoothScroll from "@/components/SmoothScroll";
+import AnalyticsTracker from "@/components/analytics/AnalyticsTracker";
 import "./globals.css";
 
 // Satoshi, served locally. Not on Google Fonts. Only the weights the UI uses
@@ -69,6 +70,7 @@ export default function RootLayout({
         className={`${satoshi.variable} ${jetbrainsMono.variable} ${pressStart.variable}`}
       >
         <SmoothScroll />
+        <AnalyticsTracker />
         <GridLines />
         <Header />
         <SideNav />

@@ -9,6 +9,7 @@ import {
   X,
 } from "lucide-react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useState } from "react";
 
 const navigation = [
@@ -20,6 +21,9 @@ const navigation = [
 
 const Header = () => {
   const [open, setOpen] = useState(false);
+  const pathname = usePathname();
+
+  if (pathname?.startsWith("/dashboard")) return null;
 
   return (
     <header className="fixed inset-x-0 top-0 z-50">

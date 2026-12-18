@@ -10,6 +10,7 @@ import { Input } from "./ui/input";
 import { Textarea } from "./ui/textarea";
 import { Button } from "./ui/button";
 import { Loader2 } from "lucide-react";
+import { trackEvent } from "@/lib/analytics/client";
 
 const contactSchema = z.object({
   name: z.string().min(3, { message: "Name is too short" }),
@@ -41,6 +42,7 @@ const ContactForm = () => {
       });
       if (!response.ok) throw new Error("Request failed");
       setSent(true);
+      trackEvent("contact_submit");
       form.reset();
     } catch {
       setError("Message failed to send. Email me directly instead.");

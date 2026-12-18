@@ -1,6 +1,7 @@
 "use client";
 
 import { Briefcase, Folder, Github, Mail, User, Wrench } from "lucide-react";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
 const items = [
@@ -24,6 +25,7 @@ const items = [
 
 const SideNav = () => {
   const [active, setActive] = useState<string>("about");
+  const pathname = usePathname();
 
   useEffect(() => {
     // The section active is the last one whose top has crossed a reading line
@@ -70,6 +72,7 @@ const SideNav = () => {
   }, []);
 
   return (
+    pathname?.startsWith("/dashboard") ? null : (
     <nav
       aria-label="On this page"
       className="group/rail fixed top-[42%] left-[calc(50%_+_404px)] z-40 hidden -translate-y-1/2 flex-col items-center gap-0.5 rounded-md border border-rule/40 bg-canvas px-2 py-3 xl:flex"
@@ -108,6 +111,7 @@ const SideNav = () => {
         );
       })}
     </nav>
+    )
   );
 };
 

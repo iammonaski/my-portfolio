@@ -31,14 +31,9 @@ const Hero = () => (
               startDelay={0}
             />
 
-            <a
-              href="https://github.com/iammonaski"
-              target="_blank"
-              rel="noreferrer"
-              className="mt-1.5 inline-block font-mono text-[13px] text-copy transition-colors hover:text-ink"
-            >
-              @iammonaski
-            </a>
+            <p className="mt-1.5 font-mono text-[13px] text-copy">
+              Fullstack Software Developer
+            </p>
 
 
             <p className="mt-3 flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-[12px] text-copy">
