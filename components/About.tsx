@@ -30,7 +30,7 @@ const About = () => (
         />
         <ScrollFade className="text-[15px] leading-7 text-copy">
           <p>
-            I&apos;m Ojomona Ethan Inedu, a full-stack engineer taking web
+            I&apos;m Ethan, a fullstack software engineer taking
             products from the first useful interaction through the systems that
             keep them reliable.
           </p>
