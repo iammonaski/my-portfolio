@@ -32,7 +32,7 @@ const Hero = () => (
             />
 
             <p className="mt-1.5 font-mono text-[13px] text-copy">
-              Fullstack Software Developer
+              Fullstack Software Engineer
             </p>
 
 
