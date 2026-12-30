@@ -2,6 +2,46 @@ import type { Project } from "@/types";
 
 export const projects: Project[] = [
   {
+    slug: "loomu",
+    image: "/images/loomu/loomu.jpg",
+    title: "Loomu",
+    subtitle:
+      "Real-time collaborative workspace with Koda AI and voice calls",
+    description:
+      "Loomu is a Notion-style collaborative workspace where teams organize nested pages, edit blocks together live with named cursors and inline comments, talk in workspace voice calls, publish pages to the web, and export anywhere. It also includes Koda, a streaming AI assistant that applies edits natively through BlockNote and Yjs so every suggestion works with sync, undo/redo, and offline persistence.",
+    role: "Product design & full-stack engineering",
+    year: "2026",
+    category: "Collaborative workspace / AI",
+    outcome:
+      "A production collaborative editor combining CRDT real-time sync, offline caching, role-based access, voice calls, and page-aware AI writing.",
+    highlights: [
+      "Real-time Yjs + Hocuspocus sync with named cursors and offline persistence",
+      "BlockNote editor with nested page tree, inline comments, and quick find",
+      "Koda AI streaming assistant with role-based permissions and Yjs-native apply",
+      "LiveKit workspace voice calls with participant presence and owner controls",
+      "Public read-only sharing, page locking, and 14-day auto-purging trash",
+      "Export pages to Markdown, HTML, plain text, DOCX, and PDF",
+    ],
+    links: {
+      live: "https://loomu.onrender.com/",
+      github: "https://github.com/iammonaski/loomu",
+    },
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "Yjs",
+      "Hocuspocus",
+      "BlockNote",
+      "tRPC",
+      "Tailwind CSS",
+      "PostgreSQL",
+      "Drizzle",
+      "Better Auth",
+      "LiveKit",
+    ],
+    images: ["/images/loomu/loomu.jpg"],
+  },
+  {
     slug: "sivva",
     image: "/images/sivva/sivva.png",
     title: "Sivva",
