@@ -77,17 +77,6 @@ const Projects = () => (
                   {project.description}
                 </p>
 
-                <div className="mt-5 flex flex-wrap gap-1.5">
-                  {project.stack.map((tech) => (
-                    <span
-                      key={tech}
-                      className="technical-label rounded-full border border-rule px-2.5 py-1 text-zinc-500"
-                    >
-                      {tech}
-                    </span>
-                  ))}
-                </div>
-
                 <Link
                   href={`/projects/${project.slug}`}
                   className="technical-label mt-auto inline-flex w-fit items-center gap-1.5 pt-6 text-copy transition-colors group-hover:text-signal"
