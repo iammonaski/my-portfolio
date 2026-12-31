@@ -2,7 +2,6 @@
 
 import {
   ArrowUpRight,
-  FileText,
   Github,
   Linkedin,
   Menu,
@@ -38,16 +37,6 @@ const Header = () => {
           </Link>
 
           <div className="flex items-center gap-3 sm:gap-4">
-            <a
-              href="/assets/resume/Ojomona_Inedu_Resume.pdf"
-              download
-              aria-label="Download résumé"
-              title="Résumé"
-              className="flex size-9 items-center justify-center rounded-full border border-rule text-copy transition-colors hover:border-zinc-600 hover:text-ink"
-            >
-              <FileText size={15} />
-            </a>
-
             <button
               type="button"
               className="flex size-9 items-center justify-center text-ink transition-colors hover:text-signal md:hidden"
@@ -84,14 +73,6 @@ const Header = () => {
                 </a>
               ))}
             </div>
-
-            <a
-              className="mt-3 flex items-center justify-between bg-ink px-4 py-3.5 font-mono text-[0.68rem] uppercase text-canvas transition-colors hover:bg-signal"
-              href="/assets/resume/Ojomona_Inedu_Resume.pdf"
-              download
-            >
-              Download résumé <FileText size={15} />
-            </a>
 
             <div className="mt-3 grid grid-cols-3 border-t border-rule pt-3">
               <a
