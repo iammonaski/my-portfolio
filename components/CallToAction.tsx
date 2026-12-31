@@ -1,6 +1,5 @@
 import {
   ArrowUpRight,
-  FileText,
   Github,
   Linkedin,
   Mail,
@@ -40,13 +39,6 @@ const CallToAction = () => (
             >
               <Github size={13} /> GitHub
             </a>
-            <a
-              className="inline-flex items-center gap-1.5 transition-colors hover:text-ink"
-              href="/assets/resume/Ojomona_Inedu_Resume.pdf"
-              download
-            >
-              <FileText size={13} /> Résumé
-            </a>
           </div>
         </div>
         <ContactForm />
@@ -63,11 +55,11 @@ const CallToAction = () => (
               Icon: Github,
             },
             {
-              href: "https://linkedin.com/in/ojomonaethaninedu",
+              href: "https://linkedin.com/in/iammonaski",
               label: "LinkedIn",
               Icon: Linkedin,
             },
-            { href: "https://x.com/monaski_", label: "X", Icon: Twitter },
+            { href: "https://x.com/iammonaski", label: "X", Icon: Twitter },
             {
               href: "mailto:skidev101@gmail.com",
               label: "Email",
